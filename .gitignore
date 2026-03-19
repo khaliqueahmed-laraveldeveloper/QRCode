@@ -1,0 +1,29 @@
+# Composer dependencies
+/vendor/
+
+# Generated QR code files
+QRCODE.png
+*.png
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.phpstorm.meta.php
+._*
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Project specific
+.git/

@@ -3,7 +3,8 @@
     "description": "QR code creation code",
     "type": "project",
     "require": {
-        "endroid/qr-code": "^6.1"
+        "endroid/qr-code": "^6.1",
+        "khanamiryan/qrcode-detector-decoder": "^2.0"
     },
     "autoload": {
         "psr-4": {

@@ -5,6 +5,7 @@ A simple PHP web application to generate QR codes using the Endroid QR Code libr
 ## Features
 
 - Generate QR codes from text input
+- QR Code Reader
 - Bootstrap-styled web interface
 - Input validation and error handling
 
